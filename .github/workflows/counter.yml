@@ -1,0 +1,40 @@
+name: Bump Post Number
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '*.AVI'
+      - '*.avi'
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Increment number in README
+        run: |
+          python3 -c '
+          import re
+          with open("README.md", "r") as f:
+              text = f.read()
+          new_text = re.sub(
+              r"(retreve the new posts: )(\d+)",
+              lambda m: f"{m.group(1)}{int(m.group(2)) + 1}",
+              text
+          )
+          with open("README.md", "w") as f:
+              f.write(new_text)
+          '
+
+      - name: Save changes to README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Bump post number" && git push)
