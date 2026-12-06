@@ -7,8 +7,7 @@ ye u can doomscroll
 
 Uploading posts coming soon!
 
-here is a number, when it changes that means there is a new post and u have to follow the intructions again to retreve the new posts:
-retreve the new posts: 1 (no this is NOT the amount of posts i dont think it maybe)
+here is a number, when it changes that means there is a new post and u have to follow the intructions again to retreve the new posts: 1 (no this is NOT the amount of posts i dont think it maybe)
 
 Remember the number or right it down so you know if it had changed
 
