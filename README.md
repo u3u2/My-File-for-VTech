@@ -16,7 +16,7 @@ here are the intrustions
 Click the [<> Code] button and then click Download ZIP.
 Go to your Files app, then open the zip.
 Once the zip is open, click the folder inside the zip.
-Then select all FOLDERS in the folder that is in the zip.
-Plug your camera (or put the SD card in) then DELETE/REMOVE ALL folder in the CAMERA and put the folders you have SELECTED into the camera.
+Then select all AVIs in the folder that is in the zip.
+Plug your camera (or put the SD card in) then REMOVE ALL items in DCIM/100VTech (or DOWNLOAD/VIDEO and DOWNLOAD/PHOTO if there is anything in there) in the CAMERA and put the AVIs you have SELECTED into DOWNLOAD/VIDEO on the camera.
 Now, unplug (or take SD out of your computer and put in the camera) and press the Playback button. (looks like [ > ] or (>))
 And now you have My File.
