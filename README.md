@@ -1,2 +1,22 @@
-# My-File-for-VTech
-a socail media, ye u can doomscroll on a camera
+![Preview](https://www.image2url.com/r2/default/images/1796583840299-52a08a1a-6367-492a-88a2-9403d4631f07.jpg)
+
+A New Social Media for the Kidizoom DUO 5.0 only.
+
+ye u can doomscroll
+
+Uploading posts coming soon!
+
+here is a number, when it changes that means there is a new post and u have to follow the intructions again to retreve the new posts:
+1 (no this is NOT the amount of posts)
+
+Remember the number or right it down so you know if it had changed
+
+here are the intrustions
+
+Click the [<> Code] button and then click Download ZIP.
+Go to your Files app, then open the zip.
+Once the zip is open, click the folder inside the zip.
+Then select all FOLDERS in the folder that is in the zip
+Plug your camera (or put the SD card in) then DELETE/REMOVE ALL folder in the CAMERA and put the folders you have SELECTED into the camera
+Now, unplug (or take SD out of your computer and put in the camera) and press the Playback button (looks like [ > ] or (>))
+And now you have My File
