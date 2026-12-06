@@ -1,7 +1,7 @@
 
 ![Preview](https://www.image2url.com/r2/default/images/1796583840299-52a08a1a-6367-492a-88a2-9403d4631f07.jpg)
 
-A New Social Media for the Kidizoom DUO 5.0 only.
+A New Social Media for the Kidizoom DUO 5.0 (and other vtech cameras).
 
 ye u can doomscroll
 
